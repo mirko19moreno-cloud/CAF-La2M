@@ -2102,3 +2102,20 @@ footer {
 .professional-icon::after {
     font-size: 28px;
 }
+.service-card .service-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    border-radius: 14px;
+    margin-bottom: 16px;
+}
+
+.service-card:has(.service-image) {
+    overflow: hidden;
+}
+
+.service-card .service-image + h3 {
+    margin-top: 12px;
+}
