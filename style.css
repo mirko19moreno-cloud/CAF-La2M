@@ -2119,3 +2119,21 @@ footer {
 .service-card .service-image + h3 {
     margin-top: 12px;
 }
+.about .about-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+    gap: 40px;
+    align-items: center;
+}
+
+.about .about-content {
+    text-align: left;
+    min-width: 0;
+}
+
+@media (max-width: 768px) {
+    .about .about-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+}
